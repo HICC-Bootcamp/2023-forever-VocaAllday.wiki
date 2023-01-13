@@ -4567,7 +4567,7 @@ input_num | INT UNSIGNED | not nulldefault 0 | 입력 받은 개수
 "cp": "01D9277753730A60000002D9",
 "ch": [
 {
-"t": "default 0"
+"t": " default 0"
 }
 ]
 }
